@@ -1,0 +1,6 @@
+# crontab -u www-data -e
+# Laravel scheduler: reminders (hourly), AMC/visit sweeps, subscription sweep, nightly backup 02:30, heartbeat.
+* * * * * cd /var/www/apollo-amc/backend && php artisan schedule:run >> /dev/null 2>&1
+
+# Optional: copy backups off the server at 03:15 (see backup-offsite.sh)
+# 15 3 * * * /var/www/apollo-amc/backend/deploy/backup-offsite.sh >> /var/www/apollo-amc/backend/storage/logs/backup-offsite.log 2>&1

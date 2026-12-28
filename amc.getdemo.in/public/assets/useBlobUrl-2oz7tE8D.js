@@ -1,0 +1,1 @@
+import{r as u,e as s}from"./index-lqc2XRhe.js";function c(r){const[n,t]=u.useState(null);return u.useEffect(()=>{if(!r)return;let e=null,l=!0;return s.get(r,{responseType:"blob"}).then(o=>{l&&(e=URL.createObjectURL(o.data),t(e))}).catch(()=>t(null)),()=>{l=!1,e&&URL.revokeObjectURL(e)}},[r]),n}export{c as u};

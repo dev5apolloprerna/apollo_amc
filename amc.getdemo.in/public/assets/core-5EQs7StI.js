@@ -1,0 +1,1 @@
+const l=[{value:"weekly",label:"Weekly"},{value:"monthly",label:"Monthly"},{value:"bi_monthly",label:"Every two months"},{value:"quarterly",label:"Quarterly"},{value:"half_yearly",label:"Half-yearly"},{value:"yearly",label:"Yearly"},{value:"custom",label:"Custom"}];export{l as F};

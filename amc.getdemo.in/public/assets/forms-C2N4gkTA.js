@@ -1,0 +1,1 @@
+import{t as f,i as m}from"./index-lqc2XRhe.js";function p(a,r,i=[]){const e=f(a);let s=!1;if(r&&e.status===422)for(const[t,o]of Object.entries(e.errors))i.includes(t)&&o[0]&&(r(t,{type:"server",message:o[0]}),s=!0);return s||m.error(e.message),e.message}export{p as h};

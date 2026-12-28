@@ -1,0 +1,27 @@
+# One address: /api -> Laravel, everything else -> React app.
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# Pass the login token through to PHP
+RewriteCond %{HTTP:Authorization} .
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteRule ^\.well-known/ - [L]
+# Backend
+RewriteRule ^(api(/.*)?|up)$ index.php [L]
+# Real files (js, css, images)
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+RewriteRule ^assets/ - [R=404,L]
+# Page links such as /login or /admin/login
+RewriteRule ^ index.html [L]
+</IfModule>
+<IfModule mod_headers.c>
+<FilesMatch "\.html$">
+Header always set Cache-Control "no-cache"
+Header always set X-Frame-Options "DENY"
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(self), geolocation=(self), microphone=()"
+</FilesMatch>
+</IfModule>

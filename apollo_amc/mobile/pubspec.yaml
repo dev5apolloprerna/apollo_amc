@@ -1,0 +1,30 @@
+name: apollo_amc
+description: Apollo AMC mobile app for technicians and service managers.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  dio: ^5.7.0
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.3.2
+  path_provider: ^2.1.4
+  image_picker: ^1.1.2
+  signature: ^5.5.0
+  geolocator: ^13.0.1
+  url_launcher: ^6.3.1
+  intl: ^0.20.1
+  connectivity_plus: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

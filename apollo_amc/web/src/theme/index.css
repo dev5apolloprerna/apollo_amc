@@ -1,0 +1,4 @@
+/* Loads the whole design: tokens → page defaults → reusable classes. Imported once by src/index.css. */
+@import './tokens.css';
+@import './base.css';
+@import './components.css';
