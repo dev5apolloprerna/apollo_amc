@@ -1,0 +1,1 @@
+import{u as r}from"./index-lqc2XRhe.js";function u(){var t;const{me:n}=r();return!((t=n==null?void 0:n.subscription)!=null&&t.read_only)}function s(...n){const{can:t}=r();return u()&&t(...n)}export{u as a,s as u};

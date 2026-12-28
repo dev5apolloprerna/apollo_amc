@@ -1,0 +1,6 @@
+/* All design lives in src/theme/ — see src/theme/README.md. */
+@import './theme/index.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

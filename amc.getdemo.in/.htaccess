@@ -1,0 +1,12 @@
+# Safety net: only used if the subdomain points at this folder instead of /public.
+# Sends every request into public/, so .env and the PHP source are never served.
+Options -Indexes
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^\.well-known/ - [L]
+RewriteCond %{REQUEST_URI} !^/public/
+RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+<IfModule !mod_rewrite.c>
+Require all denied
+</IfModule>

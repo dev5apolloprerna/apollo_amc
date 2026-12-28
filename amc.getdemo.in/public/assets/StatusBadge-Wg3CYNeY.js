@@ -1,0 +1,1 @@
+import{j as a,z as r,a2 as s}from"./index-lqc2XRhe.js";import{l as t}from"./format-B6QRGjkQ.js";function i({status:e}){return e?a.jsx(r,{tone:s[e]??"neutral",children:t(e)}):a.jsx("span",{className:"text-ink-subtle",children:"—"})}export{i as S};
