@@ -1,0 +1,68 @@
+APOLLO AMC - PHASE 3 UPDATE (only new and changed files)
+Copy the AMC folder from this zip onto C:\wamp64\www and choose 'Replace the files in the destination'.
+
+NEW FILES (46):
+  app/Console/Commands/AmcSweep.php
+  app/Http/Controllers/Api/V1/Company/AmcContractController.php
+  app/Http/Controllers/Api/V1/Company/AmcTypeController.php
+  app/Http/Controllers/Api/V1/Company/BranchController.php
+  app/Http/Controllers/Api/V1/Company/CompanyController.php
+  app/Http/Controllers/Api/V1/Company/CustomerController.php
+  app/Http/Controllers/Api/V1/Company/EmployeeController.php
+  app/Http/Controllers/Api/V1/Company/EquipmentCategoryController.php
+  app/Http/Controllers/Api/V1/Company/EquipmentController.php
+  app/Http/Controllers/Api/V1/Company/ImportController.php
+  app/Mail/EmployeeWelcomeMail.php
+  app/Services/Amc/AmcContractService.php
+  app/Services/Company/EmployeeService.php
+  app/Services/Customers/CustomerService.php
+  app/Services/Equipment/EquipmentService.php
+  app/Services/Imports/ImportDefinitions.php
+  app/Services/Imports/ImportService.php
+  app/Services/Tenancy/BranchAccess.php
+  resources/views/mail/employee-welcome.blade.php
+  resources/views/pdf/amc-contract.blade.php
+  tests/Feature/Core/CoreAmcTest.php
+  web/src/components/data/CustomerPicker.tsx
+  web/src/components/data/DataTable.tsx
+  web/src/components/data/ListToolbar.tsx
+  web/src/components/data/StatusBadge.tsx
+  web/src/components/ui/Modal.tsx
+  web/src/components/ui/Tabs.tsx
+  web/src/components/ui/TextAreaField.tsx
+  web/src/hooks/useListParams.ts
+  web/src/hooks/useWritable.ts
+  web/src/pages/amc/AmcContractDetailPage.tsx
+  web/src/pages/amc/AmcContractFormPage.tsx
+  web/src/pages/amc/AmcContractsPage.tsx
+  web/src/pages/amc/AmcTypesPage.tsx
+  web/src/pages/company/CompanySettingsPage.tsx
+  web/src/pages/company/EmployeesPage.tsx
+  web/src/pages/customers/CustomerDetailPage.tsx
+  web/src/pages/customers/CustomerFormPage.tsx
+  web/src/pages/customers/CustomersPage.tsx
+  web/src/pages/equipment/EquipmentDetailPage.tsx
+  web/src/pages/equipment/EquipmentFormPage.tsx
+  web/src/pages/equipment/EquipmentPage.tsx
+  web/src/pages/equipment/EquipmentTypesPage.tsx
+  web/src/pages/imports/ImportsPage.tsx
+  web/src/services/resources.ts
+  web/src/types/core.ts
+
+CHANGED FILES (16):
+  README-FIRST.txt
+  app/Http/Controllers/Controller.php
+  app/Models/AmcContract.php
+  app/Models/Customer.php
+  app/Models/CustomerLocation.php
+  app/Models/Equipment.php
+  app/Models/EquipmentCategory.php
+  app/Services/Auth/CompanyAuthService.php
+  app/Services/Billing/NumberSequenceService.php
+  docs/PROJECT_STATUS.md
+  docs/api/04-api-inventory.md
+  routes/api.php
+  routes/console.php
+  web/src/App.tsx
+  web/src/components/ui/index.ts
+  web/src/layouts/CompanyShell.tsx

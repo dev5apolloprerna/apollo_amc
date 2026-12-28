@@ -1,0 +1,61 @@
+APOLLO AMC - PHASE 5 UPDATE (only new and changed files)
+Copy the AMC folder from this zip onto C:\wamp64\www and choose 'Replace the files in the destination'.
+
+NEW FILES (38):
+  app/Console/Commands/RunNotifications.php
+  app/Http/Controllers/Api/V1/Company/InvoiceController.php
+  app/Http/Controllers/Api/V1/Company/NotificationController.php
+  app/Http/Controllers/Api/V1/Company/PaymentController.php
+  app/Http/Controllers/Api/V1/Company/QuotationController.php
+  app/Http/Controllers/Api/V1/Company/RenewalController.php
+  app/Http/Controllers/Api/V1/Company/ReportController.php
+  app/Http/Controllers/Api/V1/PublicSite/PublicQuotationController.php
+  app/Mail/TemplateMail.php
+  app/Services/Commercial/CommercialPdf.php
+  app/Services/Commercial/InvoiceService.php
+  app/Services/Commercial/LineCalculator.php
+  app/Services/Commercial/PaymentService.php
+  app/Services/Commercial/QuotationService.php
+  app/Services/Commercial/RenewalService.php
+  app/Services/Notifications/NotificationService.php
+  app/Services/Reports/ReportService.php
+  resources/views/mail/template.blade.php
+  resources/views/pdf/commercial.blade.php
+  resources/views/pdf/receipt.blade.php
+  tests/Feature/Commercial/CommercialTest.php
+  web/src/components/commercial/ContractBilling.tsx
+  web/src/components/commercial/LineItemsEditor.tsx
+  web/src/components/commercial/RecordPaymentModal.tsx
+  web/src/components/layout/NotificationBell.tsx
+  web/src/pages/invoices/InvoiceDetailPage.tsx
+  web/src/pages/invoices/InvoiceFormPage.tsx
+  web/src/pages/invoices/InvoicesPage.tsx
+  web/src/pages/payments/PaymentsPage.tsx
+  web/src/pages/public/QuotePublicPage.tsx
+  web/src/pages/quotations/QuotationDetailPage.tsx
+  web/src/pages/quotations/QuotationFormPage.tsx
+  web/src/pages/quotations/QuotationsPage.tsx
+  web/src/pages/renewals/RenewalDetailPage.tsx
+  web/src/pages/renewals/RenewalsPage.tsx
+  web/src/pages/reports/ReportsPage.tsx
+  web/src/pages/settings/NotificationSettingsPage.tsx
+  web/src/types/commercial.ts
+
+CHANGED FILES (17):
+  README-FIRST.txt
+  START.bat
+  app/Http/Responses/ApiResponse.php
+  app/Models/AmcContract.php
+  app/Services/Amc/AmcContractService.php
+  app/Services/Service/ComplaintService.php
+  app/Services/Service/ServiceReportService.php
+  app/Services/Service/VisitService.php
+  docs/PROJECT_STATUS.md
+  docs/api/04-api-inventory.md
+  routes/api.php
+  routes/console.php
+  web/src/App.tsx
+  web/src/components/data/StatusBadge.tsx
+  web/src/layouts/AppShell.tsx
+  web/src/layouts/CompanyShell.tsx
+  web/src/pages/amc/AmcContractDetailPage.tsx

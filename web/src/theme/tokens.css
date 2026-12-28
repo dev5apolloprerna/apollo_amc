@@ -1,0 +1,54 @@
+/*
+ * ============================================================
+ *  APOLLO AMC — DESIGN TOKENS  (change the look of the whole web app here)
+ * ============================================================
+ *  Colours are written as "R G B" numbers (no commas, no #) so Tailwind can
+ *  add transparency, e.g. bg-primary/10. Convert a hex colour at any
+ *  "hex to rgb" website: #173B70 → 23 59 112.
+ *
+ *  Tailwind class names that use each colour are shown on the right.
+ *  After saving, the browser updates by itself while START.bat is running.
+ */
+:root {
+  /* Brand */
+  --primary: 23 59 112;          /* #173B70  bg-primary  text-primary  border-primary */
+  --primary-hover: 17 45 87;     /* #112D57  hover:bg-primary-hover */
+  --primary-soft: 232 238 248;   /* #E8EEF8  bg-primary-soft (light tint) */
+  --secondary: 13 148 136;       /* #0D9488  bg-secondary  text-secondary (teal accent) */
+  --secondary-soft: 224 245 242; /* #E0F5F2  bg-secondary-soft */
+
+  /* Page and text */
+  --background: 245 247 251;     /* #F5F7FB  bg-background (page behind cards) */
+  --surface: 255 255 255;        /* #FFFFFF  bg-surface (cards, inputs, menus) */
+  --border: 226 231 240;         /* #E2E7F0  border-border */
+  --text: 23 32 51;              /* #172033  text-ink */
+  --text-muted: 85 96 118;       /* #556076  text-ink-muted */
+  --text-subtle: 132 142 162;    /* #848EA2  text-ink-subtle */
+
+  /* Status */
+  --success: 22 163 74;          /* #16A34A  text-success  bg-success */
+  --success-soft: 228 246 234;
+  --warning: 217 119 6;          /* #D97706  text-warning */
+  --warning-soft: 254 243 224;
+  --danger: 220 38 38;           /* #DC2626  text-danger */
+  --danger-soft: 253 232 232;
+
+  /* Extra chart colours (charts use primary, secondary, warning, these, danger, success) */
+  --chart-4: 124 58 237;         /* #7C3AED purple */
+  --chart-5: 14 165 233;         /* #0EA5E9 sky */
+  --chart-8: 100 116 139;        /* #64748B slate */
+
+  /* Type */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;  /* font-sans */
+
+  /* Shape */
+  --radius-card: 0.875rem;       /* rounded-card (cards, modals) */
+  --radius-control: 0.5rem;      /* rounded-control (buttons, inputs) */
+  --shadow-card: 0 1px 2px rgb(23 32 51 / 0.04), 0 2px 8px rgb(23 32 51 / 0.05);  /* shadow-card */
+  --shadow-pop: 0 8px 24px rgb(23 32 51 / 0.12);                                  /* shadow-pop (menus, modals) */
+
+  /* Layout */
+  --sidebar-width: 16rem;
+  --sidebar-width-collapsed: 4.5rem;
+  --topbar-height: 4rem;
+}

@@ -1,0 +1,25 @@
+Design folder update: files added or changed
+Copy the AMC folder onto C:\wamp64\www and choose Replace.
+
+ADDED:
+  web/src/theme/README.md
+  web/src/theme/base.css
+  web/src/theme/colors.ts
+  web/src/theme/components.css
+  web/src/theme/index.css
+  web/src/theme/tokens.css
+  web/src/theme/ui.ts
+
+CHANGED:
+  mobile/lib/ui/theme.dart
+  web/src/components/data/StatusBadge.tsx
+  web/src/components/service/SignaturePad.tsx
+  web/src/components/ui/Alert.tsx
+  web/src/components/ui/Badge.tsx
+  web/src/components/ui/Button.tsx
+  web/src/components/ui/Logo.tsx
+  web/src/index.css
+  web/src/pages/admin/AdminDashboardPage.tsx
+  web/src/pages/reports/ReportsPage.tsx
+  web/src/utils/razorpay.ts
+  web/tailwind.config.ts

@@ -1,0 +1,1871 @@
+{
+  "plans": [
+    {
+      "code": "starter",
+      "name": "Starter",
+      "description": "For small service teams getting organised.",
+      "is_custom": false,
+      "sort_order": 1,
+      "prices": [
+        [
+          "monthly",
+          30,
+          "799.00"
+        ],
+        [
+          "days_180",
+          180,
+          "4499.00"
+        ],
+        [
+          "annual",
+          365,
+          "7990.00"
+        ]
+      ],
+      "limits": {
+        "active_amcs": 100,
+        "customers": 500,
+        "equipment": 500,
+        "staff": 2,
+        "technicians": -1,
+        "branches": 1,
+        "storage_mb": 1024
+      },
+      "features": [
+        "customers",
+        "equipment",
+        "amc_contracts",
+        "service_reminders",
+        "basic_scheduling",
+        "basic_reports",
+        "technician_portal",
+        "digital_service_report"
+      ]
+    },
+    {
+      "code": "growth",
+      "name": "Growth",
+      "description": "Complaints, technicians, checklists and renewals.",
+      "is_custom": false,
+      "sort_order": 2,
+      "prices": [
+        [
+          "monthly",
+          30,
+          "1499.00"
+        ],
+        [
+          "days_180",
+          180,
+          "8499.00"
+        ],
+        [
+          "annual",
+          365,
+          "14990.00"
+        ]
+      ],
+      "limits": {
+        "active_amcs": 500,
+        "customers": 2500,
+        "equipment": 2500,
+        "staff": 5,
+        "technicians": -1,
+        "branches": 2,
+        "storage_mb": 5120
+      },
+      "features": [
+        "customers",
+        "equipment",
+        "amc_contracts",
+        "service_reminders",
+        "basic_scheduling",
+        "basic_reports",
+        "technician_portal",
+        "digital_service_report",
+        "complaints",
+        "technician_assignment",
+        "preventive_maintenance",
+        "service_checklists",
+        "renewal_pipeline",
+        "quotations",
+        "customer_payments",
+        "excel_reports",
+        "excel_import"
+      ]
+    },
+    {
+      "code": "business",
+      "name": "Business",
+      "description": "Multi-branch operations with automation and analytics.",
+      "is_custom": false,
+      "sort_order": 3,
+      "prices": [
+        [
+          "monthly",
+          30,
+          "2999.00"
+        ],
+        [
+          "days_180",
+          180,
+          "16999.00"
+        ],
+        [
+          "annual",
+          365,
+          "29990.00"
+        ]
+      ],
+      "limits": {
+        "active_amcs": 2000,
+        "customers": 10000,
+        "equipment": 10000,
+        "staff": 15,
+        "technicians": -1,
+        "branches": -1,
+        "storage_mb": 20480
+      },
+      "features": [
+        "customers",
+        "equipment",
+        "amc_contracts",
+        "service_reminders",
+        "basic_scheduling",
+        "basic_reports",
+        "technician_portal",
+        "digital_service_report",
+        "complaints",
+        "technician_assignment",
+        "preventive_maintenance",
+        "service_checklists",
+        "renewal_pipeline",
+        "quotations",
+        "customer_payments",
+        "excel_reports",
+        "excel_import",
+        "multi_branch",
+        "advanced_analytics",
+        "qr_equipment",
+        "custom_checklists",
+        "renewal_automation",
+        "whatsapp",
+        "advanced_reports",
+        "api_integrations"
+      ]
+    },
+    {
+      "code": "enterprise",
+      "name": "Enterprise",
+      "description": "Custom pricing, limits and features.",
+      "is_custom": true,
+      "sort_order": 4,
+      "prices": [],
+      "limits": {
+        "active_amcs": -1,
+        "customers": -1,
+        "equipment": -1,
+        "staff": -1,
+        "technicians": -1,
+        "branches": -1,
+        "storage_mb": -1
+      },
+      "features": [
+        "customers",
+        "equipment",
+        "amc_contracts",
+        "service_reminders",
+        "basic_scheduling",
+        "basic_reports",
+        "technician_portal",
+        "digital_service_report",
+        "complaints",
+        "technician_assignment",
+        "preventive_maintenance",
+        "service_checklists",
+        "renewal_pipeline",
+        "quotations",
+        "customer_payments",
+        "excel_reports",
+        "excel_import",
+        "multi_branch",
+        "advanced_analytics",
+        "qr_equipment",
+        "custom_checklists",
+        "renewal_automation",
+        "whatsapp",
+        "advanced_reports",
+        "api_integrations",
+        "custom_limits",
+        "priority_support"
+      ]
+    }
+  ],
+  "system_settings": {
+    "trial": {
+      "value": {
+        "days": 7,
+        "plan_code": "starter",
+        "limits": {
+          "customers": 25,
+          "active_amcs": 50,
+          "equipment": 50,
+          "staff": 2,
+          "technicians": -1,
+          "branches": 1,
+          "storage_mb": 512,
+          "notifications_per_month": 100
+        },
+        "features": [
+          "customers",
+          "equipment",
+          "amc_contracts",
+          "service_reminders",
+          "basic_scheduling",
+          "basic_reports",
+          "technician_portal",
+          "digital_service_report",
+          "complaints",
+          "technician_assignment"
+        ]
+      },
+      "description": "Free trial duration, limits and features"
+    },
+    "subscription_grace_period_days": {
+      "value": 7,
+      "description": "Days of read-only grace after expiry (to be confirmed)"
+    },
+    "subscription_reminder_days": {
+      "value": [
+        15,
+        7,
+        3,
+        1,
+        0
+      ],
+      "description": "Days before expiry to send renewal reminders"
+    },
+    "amc_expiry_windows": {
+      "value": [
+        7,
+        15,
+        30,
+        60,
+        90
+      ],
+      "description": "Renewal pipeline windows (days)"
+    },
+    "data_retention_days_after_expiry": {
+      "value": 180,
+      "description": "Days company data is retained after subscription expiry"
+    },
+    "apollo_billing": {
+      "value": {
+        "legal_name": "Apollo Infotech",
+        "gstin": null,
+        "state_code": "24",
+        "sac_code": "998314",
+        "invoice_prefix": "AI/SAAS",
+        "address": null
+      },
+      "description": "Apollo Infotech SaaS billing identity (confirm GSTIN/state with accounts)"
+    }
+  },
+  "tax_settings": [
+    {
+      "name": "GST 18%",
+      "rate": "18.00",
+      "cgst_rate": "9.00",
+      "sgst_rate": "9.00",
+      "igst_rate": "18.00",
+      "sac_code": "998314",
+      "state_code": "24",
+      "is_default": true
+    }
+  ],
+  "industry_templates": [
+    {
+      "code": "cctv",
+      "name": "CCTV & security systems",
+      "description": "Starter configuration for cctv & security systems businesses.",
+      "equipment_categories": [
+        "CCTV system",
+        "Access control",
+        "Intrusion alarm"
+      ],
+      "custom_fields": {
+        "CCTV system": [
+          {
+            "label": "Number of cameras",
+            "field_key": "camera_count",
+            "field_type": "number",
+            "unit": null
+          },
+          {
+            "label": "DVR/NVR model",
+            "field_key": "recorder_model",
+            "field_type": "text",
+            "unit": null
+          },
+          {
+            "label": "Storage capacity",
+            "field_key": "storage_capacity",
+            "field_type": "number",
+            "unit": "TB"
+          }
+        ]
+      },
+      "amc_types": [
+        {
+          "code": "CAMC",
+          "name": "Comprehensive AMC",
+          "category": "comprehensive",
+          "parts_included": true
+        },
+        {
+          "code": "NCAMC",
+          "name": "Non-Comprehensive AMC",
+          "category": "non_comprehensive",
+          "parts_included": false
+        },
+        {
+          "code": "PMC",
+          "name": "Preventive Maintenance Contract",
+          "category": "preventive",
+          "parts_included": false
+        },
+        {
+          "code": "OCSC",
+          "name": "On-Call Service Contract",
+          "category": "on_call",
+          "parts_included": false
+        }
+      ],
+      "service_types": [
+        {
+          "code": "PM",
+          "name": "Preventive maintenance",
+          "kind": "preventive"
+        },
+        {
+          "code": "BD",
+          "name": "Breakdown repair",
+          "kind": "breakdown"
+        },
+        {
+          "code": "INST",
+          "name": "Installation",
+          "kind": "installation"
+        },
+        {
+          "code": "INSP",
+          "name": "Inspection",
+          "kind": "inspection"
+        }
+      ],
+      "checklists": [
+        {
+          "name": "CCTV system preventive checklist",
+          "equipment_category": "CCTV system",
+          "questions": [
+            {
+              "question": "Camera image quality checked",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Camera lens cleaned",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Camera alignment checked",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Cable connections checked",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "NVR storage checked",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Recording functionality checked",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Remote viewing tested",
+              "type": "pass_fail",
+              "is_required": true
+            }
+          ]
+        }
+      ],
+      "sort_order": 1
+    },
+    {
+      "code": "it_hardware",
+      "name": "IT hardware & computers",
+      "description": "Starter configuration for it hardware & computers businesses.",
+      "equipment_categories": [
+        "Desktop",
+        "Laptop",
+        "Printer",
+        "UPS"
+      ],
+      "custom_fields": {
+        "UPS": [
+          {
+            "label": "Capacity",
+            "field_key": "capacity_kva",
+            "field_type": "number",
+            "unit": "kVA"
+          },
+          {
+            "label": "Battery count",
+            "field_key": "battery_count",
+            "field_type": "number",
+            "unit": null
+          }
+        ]
+      },
+      "amc_types": [
+        {
+          "code": "CAMC",
+          "name": "Comprehensive AMC",
+          "category": "comprehensive",
+          "parts_included": true
+        },
+        {
+          "code": "NCAMC",
+          "name": "Non-Comprehensive AMC",
+          "category": "non_comprehensive",
+          "parts_included": false
+        },
+        {
+          "code": "PMC",
+          "name": "Preventive Maintenance Contract",
+          "category": "preventive",
+          "parts_included": false
+        },
+        {
+          "code": "OCSC",
+          "name": "On-Call Service Contract",
+          "category": "on_call",
+          "parts_included": false
+        }
+      ],
+      "service_types": [
+        {
+          "code": "PM",
+          "name": "Preventive maintenance",
+          "kind": "preventive"
+        },
+        {
+          "code": "BD",
+          "name": "Breakdown repair",
+          "kind": "breakdown"
+        },
+        {
+          "code": "INST",
+          "name": "Installation",
+          "kind": "installation"
+        },
+        {
+          "code": "INSP",
+          "name": "Inspection",
+          "kind": "inspection"
+        }
+      ],
+      "checklists": [],
+      "sort_order": 2
+    },
+    {
+      "code": "networking",
+      "name": "Networking & servers",
+      "description": "Starter configuration for networking & servers businesses.",
+      "equipment_categories": [
+        "Server",
+        "Switch / router",
+        "Firewall",
+        "Wi-Fi access point"
+      ],
+      "custom_fields": {
+        "Server": [
+          {
+            "label": "Processor",
+            "field_key": "cpu",
+            "field_type": "text",
+            "unit": null
+          },
+          {
+            "label": "RAM",
+            "field_key": "ram_gb",
+            "field_type": "number",
+            "unit": "GB"
+          }
+        ]
+      },
+      "amc_types": [
+        {
+          "code": "CAMC",
+          "name": "Comprehensive AMC",
+          "category": "comprehensive",
+          "parts_included": true
+        },
+        {
+          "code": "NCAMC",
+          "name": "Non-Comprehensive AMC",
+          "category": "non_comprehensive",
+          "parts_included": false
+        },
+        {
+          "code": "PMC",
+          "name": "Preventive Maintenance Contract",
+          "category": "preventive",
+          "parts_included": false
+        },
+        {
+          "code": "OCSC",
+          "name": "On-Call Service Contract",
+          "category": "on_call",
+          "parts_included": false
+        }
+      ],
+      "service_types": [
+        {
+          "code": "PM",
+          "name": "Preventive maintenance",
+          "kind": "preventive"
+        },
+        {
+          "code": "BD",
+          "name": "Breakdown repair",
+          "kind": "breakdown"
+        },
+        {
+          "code": "INST",
+          "name": "Installation",
+          "kind": "installation"
+        },
+        {
+          "code": "INSP",
+          "name": "Inspection",
+          "kind": "inspection"
+        }
+      ],
+      "checklists": [],
+      "sort_order": 3
+    },
+    {
+      "code": "hvac",
+      "name": "Air conditioning & HVAC",
+      "description": "Starter configuration for air conditioning & hvac businesses.",
+      "equipment_categories": [
+        "Split AC",
+        "Ductable / VRF",
+        "Chiller"
+      ],
+      "custom_fields": {
+        "Split AC": [
+          {
+            "label": "AC capacity",
+            "field_key": "capacity_tr",
+            "field_type": "number",
+            "unit": "TR"
+          },
+          {
+            "label": "Refrigerant type",
+            "field_key": "refrigerant",
+            "field_type": "select",
+            "unit": null
+          }
+        ]
+      },
+      "amc_types": [
+        {
+          "code": "CAMC",
+          "name": "Comprehensive AMC",
+          "category": "comprehensive",
+          "parts_included": true
+        },
+        {
+          "code": "NCAMC",
+          "name": "Non-Comprehensive AMC",
+          "category": "non_comprehensive",
+          "parts_included": false
+        },
+        {
+          "code": "PMC",
+          "name": "Preventive Maintenance Contract",
+          "category": "preventive",
+          "parts_included": false
+        },
+        {
+          "code": "OCSC",
+          "name": "On-Call Service Contract",
+          "category": "on_call",
+          "parts_included": false
+        }
+      ],
+      "service_types": [
+        {
+          "code": "PM",
+          "name": "Preventive maintenance",
+          "kind": "preventive"
+        },
+        {
+          "code": "BD",
+          "name": "Breakdown repair",
+          "kind": "breakdown"
+        },
+        {
+          "code": "INST",
+          "name": "Installation",
+          "kind": "installation"
+        },
+        {
+          "code": "INSP",
+          "name": "Inspection",
+          "kind": "inspection"
+        }
+      ],
+      "checklists": [
+        {
+          "name": "Split AC preventive checklist",
+          "equipment_category": "Split AC",
+          "questions": [
+            {
+              "question": "Filter condition",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Cooling performance",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Electrical connections",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Refrigerant pressure",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Outdoor unit cleaning",
+              "type": "pass_fail",
+              "is_required": true
+            }
+          ]
+        }
+      ],
+      "sort_order": 4
+    },
+    {
+      "code": "ro_water",
+      "name": "RO purifiers & water treatment",
+      "description": "Starter configuration for ro purifiers & water treatment businesses.",
+      "equipment_categories": [
+        "RO purifier",
+        "Water softener"
+      ],
+      "custom_fields": {
+        "RO purifier": [
+          {
+            "label": "Capacity",
+            "field_key": "capacity_lph",
+            "field_type": "number",
+            "unit": "LPH"
+          }
+        ]
+      },
+      "amc_types": [
+        {
+          "code": "CAMC",
+          "name": "Comprehensive AMC",
+          "category": "comprehensive",
+          "parts_included": true
+        },
+        {
+          "code": "NCAMC",
+          "name": "Non-Comprehensive AMC",
+          "category": "non_comprehensive",
+          "parts_included": false
+        },
+        {
+          "code": "PMC",
+          "name": "Preventive Maintenance Contract",
+          "category": "preventive",
+          "parts_included": false
+        },
+        {
+          "code": "OCSC",
+          "name": "On-Call Service Contract",
+          "category": "on_call",
+          "parts_included": false
+        }
+      ],
+      "service_types": [
+        {
+          "code": "PM",
+          "name": "Preventive maintenance",
+          "kind": "preventive"
+        },
+        {
+          "code": "BD",
+          "name": "Breakdown repair",
+          "kind": "breakdown"
+        },
+        {
+          "code": "INST",
+          "name": "Installation",
+          "kind": "installation"
+        },
+        {
+          "code": "INSP",
+          "name": "Inspection",
+          "kind": "inspection"
+        }
+      ],
+      "checklists": [
+        {
+          "name": "RO purifier preventive checklist",
+          "equipment_category": "RO purifier",
+          "questions": [
+            {
+              "question": "TDS checked",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Filters inspected",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Membrane checked",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Leak check",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Tank sanitised",
+              "type": "pass_fail",
+              "is_required": true
+            }
+          ]
+        }
+      ],
+      "sort_order": 5
+    },
+    {
+      "code": "solar",
+      "name": "Solar installation & maintenance",
+      "description": "Starter configuration for solar installation & maintenance businesses.",
+      "equipment_categories": [
+        "Solar PV system"
+      ],
+      "custom_fields": {
+        "Solar PV system": [
+          {
+            "label": "System capacity",
+            "field_key": "capacity_kw",
+            "field_type": "number",
+            "unit": "kW"
+          },
+          {
+            "label": "Inverter details",
+            "field_key": "inverter",
+            "field_type": "text",
+            "unit": null
+          },
+          {
+            "label": "Number of panels",
+            "field_key": "panel_count",
+            "field_type": "number",
+            "unit": null
+          }
+        ]
+      },
+      "amc_types": [
+        {
+          "code": "CAMC",
+          "name": "Comprehensive AMC",
+          "category": "comprehensive",
+          "parts_included": true
+        },
+        {
+          "code": "NCAMC",
+          "name": "Non-Comprehensive AMC",
+          "category": "non_comprehensive",
+          "parts_included": false
+        },
+        {
+          "code": "PMC",
+          "name": "Preventive Maintenance Contract",
+          "category": "preventive",
+          "parts_included": false
+        },
+        {
+          "code": "OCSC",
+          "name": "On-Call Service Contract",
+          "category": "on_call",
+          "parts_included": false
+        }
+      ],
+      "service_types": [
+        {
+          "code": "PM",
+          "name": "Preventive maintenance",
+          "kind": "preventive"
+        },
+        {
+          "code": "BD",
+          "name": "Breakdown repair",
+          "kind": "breakdown"
+        },
+        {
+          "code": "INST",
+          "name": "Installation",
+          "kind": "installation"
+        },
+        {
+          "code": "INSP",
+          "name": "Inspection",
+          "kind": "inspection"
+        }
+      ],
+      "checklists": [
+        {
+          "name": "Solar PV system preventive checklist",
+          "equipment_category": "Solar PV system",
+          "questions": [
+            {
+              "question": "Panels cleaned",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Inverter status checked",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Generation reading recorded",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Earthing checked",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Cable/MC4 connectors checked",
+              "type": "pass_fail",
+              "is_required": true
+            }
+          ]
+        }
+      ],
+      "sort_order": 6
+    },
+    {
+      "code": "lift",
+      "name": "Lifts & elevators",
+      "description": "Starter configuration for lifts & elevators businesses.",
+      "equipment_categories": [
+        "Passenger lift"
+      ],
+      "custom_fields": {
+        "Passenger lift": [
+          {
+            "label": "Capacity",
+            "field_key": "capacity_persons",
+            "field_type": "number",
+            "unit": "persons"
+          },
+          {
+            "label": "Floors served",
+            "field_key": "floors",
+            "field_type": "number",
+            "unit": null
+          }
+        ]
+      },
+      "amc_types": [
+        {
+          "code": "CAMC",
+          "name": "Comprehensive AMC",
+          "category": "comprehensive",
+          "parts_included": true
+        },
+        {
+          "code": "NCAMC",
+          "name": "Non-Comprehensive AMC",
+          "category": "non_comprehensive",
+          "parts_included": false
+        },
+        {
+          "code": "PMC",
+          "name": "Preventive Maintenance Contract",
+          "category": "preventive",
+          "parts_included": false
+        },
+        {
+          "code": "OCSC",
+          "name": "On-Call Service Contract",
+          "category": "on_call",
+          "parts_included": false
+        }
+      ],
+      "service_types": [
+        {
+          "code": "PM",
+          "name": "Preventive maintenance",
+          "kind": "preventive"
+        },
+        {
+          "code": "BD",
+          "name": "Breakdown repair",
+          "kind": "breakdown"
+        },
+        {
+          "code": "INST",
+          "name": "Installation",
+          "kind": "installation"
+        },
+        {
+          "code": "INSP",
+          "name": "Inspection",
+          "kind": "inspection"
+        }
+      ],
+      "checklists": [
+        {
+          "name": "Passenger lift preventive checklist",
+          "equipment_category": "Passenger lift",
+          "questions": [
+            {
+              "question": "Door operation",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Brake check",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Ropes inspected",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Emergency alarm tested",
+              "type": "pass_fail",
+              "is_required": true
+            }
+          ]
+        }
+      ],
+      "sort_order": 7
+    },
+    {
+      "code": "industrial",
+      "name": "Industrial machinery",
+      "description": "Starter configuration for industrial machinery businesses.",
+      "equipment_categories": [
+        "Machine"
+      ],
+      "custom_fields": {
+        "Machine": [
+          {
+            "label": "Machine capacity",
+            "field_key": "capacity",
+            "field_type": "text",
+            "unit": null
+          },
+          {
+            "label": "Operating hours",
+            "field_key": "operating_hours",
+            "field_type": "number",
+            "unit": "h"
+          },
+          {
+            "label": "Machine identification number",
+            "field_key": "machine_id",
+            "field_type": "text",
+            "unit": null
+          }
+        ]
+      },
+      "amc_types": [
+        {
+          "code": "CAMC",
+          "name": "Comprehensive AMC",
+          "category": "comprehensive",
+          "parts_included": true
+        },
+        {
+          "code": "NCAMC",
+          "name": "Non-Comprehensive AMC",
+          "category": "non_comprehensive",
+          "parts_included": false
+        },
+        {
+          "code": "PMC",
+          "name": "Preventive Maintenance Contract",
+          "category": "preventive",
+          "parts_included": false
+        },
+        {
+          "code": "OCSC",
+          "name": "On-Call Service Contract",
+          "category": "on_call",
+          "parts_included": false
+        }
+      ],
+      "service_types": [
+        {
+          "code": "PM",
+          "name": "Preventive maintenance",
+          "kind": "preventive"
+        },
+        {
+          "code": "BD",
+          "name": "Breakdown repair",
+          "kind": "breakdown"
+        },
+        {
+          "code": "INST",
+          "name": "Installation",
+          "kind": "installation"
+        },
+        {
+          "code": "INSP",
+          "name": "Inspection",
+          "kind": "inspection"
+        }
+      ],
+      "checklists": [
+        {
+          "name": "Machine preventive checklist",
+          "equipment_category": "Machine",
+          "questions": [
+            {
+              "question": "Lubrication",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Vibration check",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Safety guards in place",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Electrical panel inspected",
+              "type": "pass_fail",
+              "is_required": true
+            }
+          ]
+        }
+      ],
+      "sort_order": 8
+    },
+    {
+      "code": "fire_safety",
+      "name": "Fire safety systems",
+      "description": "Starter configuration for fire safety systems businesses.",
+      "equipment_categories": [
+        "Fire extinguisher",
+        "Fire alarm panel",
+        "Sprinkler system"
+      ],
+      "custom_fields": {
+        "Fire extinguisher": [
+          {
+            "label": "Type",
+            "field_key": "agent_type",
+            "field_type": "select",
+            "unit": null
+          },
+          {
+            "label": "Refill due",
+            "field_key": "refill_due",
+            "field_type": "date",
+            "unit": null
+          }
+        ]
+      },
+      "amc_types": [
+        {
+          "code": "CAMC",
+          "name": "Comprehensive AMC",
+          "category": "comprehensive",
+          "parts_included": true
+        },
+        {
+          "code": "NCAMC",
+          "name": "Non-Comprehensive AMC",
+          "category": "non_comprehensive",
+          "parts_included": false
+        },
+        {
+          "code": "PMC",
+          "name": "Preventive Maintenance Contract",
+          "category": "preventive",
+          "parts_included": false
+        },
+        {
+          "code": "OCSC",
+          "name": "On-Call Service Contract",
+          "category": "on_call",
+          "parts_included": false
+        }
+      ],
+      "service_types": [
+        {
+          "code": "PM",
+          "name": "Preventive maintenance",
+          "kind": "preventive"
+        },
+        {
+          "code": "BD",
+          "name": "Breakdown repair",
+          "kind": "breakdown"
+        },
+        {
+          "code": "INST",
+          "name": "Installation",
+          "kind": "installation"
+        },
+        {
+          "code": "INSP",
+          "name": "Inspection",
+          "kind": "inspection"
+        }
+      ],
+      "checklists": [
+        {
+          "name": "Fire extinguisher preventive checklist",
+          "equipment_category": "Fire extinguisher",
+          "questions": [
+            {
+              "question": "Pressure gauge OK",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Seal intact",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Hose & nozzle OK",
+              "type": "pass_fail",
+              "is_required": true
+            }
+          ]
+        }
+      ],
+      "sort_order": 9
+    },
+    {
+      "code": "medical",
+      "name": "Medical equipment",
+      "description": "Starter configuration for medical equipment businesses.",
+      "equipment_categories": [
+        "Diagnostic equipment",
+        "Patient monitor",
+        "Sterilizer"
+      ],
+      "custom_fields": {},
+      "amc_types": [
+        {
+          "code": "CAMC",
+          "name": "Comprehensive AMC",
+          "category": "comprehensive",
+          "parts_included": true
+        },
+        {
+          "code": "NCAMC",
+          "name": "Non-Comprehensive AMC",
+          "category": "non_comprehensive",
+          "parts_included": false
+        },
+        {
+          "code": "PMC",
+          "name": "Preventive Maintenance Contract",
+          "category": "preventive",
+          "parts_included": false
+        },
+        {
+          "code": "OCSC",
+          "name": "On-Call Service Contract",
+          "category": "on_call",
+          "parts_included": false
+        }
+      ],
+      "service_types": [
+        {
+          "code": "PM",
+          "name": "Preventive maintenance",
+          "kind": "preventive"
+        },
+        {
+          "code": "BD",
+          "name": "Breakdown repair",
+          "kind": "breakdown"
+        },
+        {
+          "code": "INST",
+          "name": "Installation",
+          "kind": "installation"
+        },
+        {
+          "code": "INSP",
+          "name": "Inspection",
+          "kind": "inspection"
+        }
+      ],
+      "checklists": [],
+      "sort_order": 10
+    },
+    {
+      "code": "generators",
+      "name": "Generators & electrical",
+      "description": "Starter configuration for generators & electrical businesses.",
+      "equipment_categories": [
+        "DG set"
+      ],
+      "custom_fields": {
+        "DG set": [
+          {
+            "label": "Rating",
+            "field_key": "rating_kva",
+            "field_type": "number",
+            "unit": "kVA"
+          },
+          {
+            "label": "Run hours",
+            "field_key": "run_hours",
+            "field_type": "number",
+            "unit": "h"
+          }
+        ]
+      },
+      "amc_types": [
+        {
+          "code": "CAMC",
+          "name": "Comprehensive AMC",
+          "category": "comprehensive",
+          "parts_included": true
+        },
+        {
+          "code": "NCAMC",
+          "name": "Non-Comprehensive AMC",
+          "category": "non_comprehensive",
+          "parts_included": false
+        },
+        {
+          "code": "PMC",
+          "name": "Preventive Maintenance Contract",
+          "category": "preventive",
+          "parts_included": false
+        },
+        {
+          "code": "OCSC",
+          "name": "On-Call Service Contract",
+          "category": "on_call",
+          "parts_included": false
+        }
+      ],
+      "service_types": [
+        {
+          "code": "PM",
+          "name": "Preventive maintenance",
+          "kind": "preventive"
+        },
+        {
+          "code": "BD",
+          "name": "Breakdown repair",
+          "kind": "breakdown"
+        },
+        {
+          "code": "INST",
+          "name": "Installation",
+          "kind": "installation"
+        },
+        {
+          "code": "INSP",
+          "name": "Inspection",
+          "kind": "inspection"
+        }
+      ],
+      "checklists": [
+        {
+          "name": "DG set preventive checklist",
+          "equipment_category": "DG set",
+          "questions": [
+            {
+              "question": "Oil level",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Coolant level",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Battery voltage",
+              "type": "pass_fail",
+              "is_required": true
+            },
+            {
+              "question": "Load test",
+              "type": "pass_fail",
+              "is_required": true
+            }
+          ]
+        }
+      ],
+      "sort_order": 11
+    },
+    {
+      "code": "compressors",
+      "name": "Compressors & pumps",
+      "description": "Starter configuration for compressors & pumps businesses.",
+      "equipment_categories": [
+        "Air compressor",
+        "Pump"
+      ],
+      "custom_fields": {
+        "Air compressor": [
+          {
+            "label": "Capacity",
+            "field_key": "capacity_cfm",
+            "field_type": "number",
+            "unit": "CFM"
+          }
+        ]
+      },
+      "amc_types": [
+        {
+          "code": "CAMC",
+          "name": "Comprehensive AMC",
+          "category": "comprehensive",
+          "parts_included": true
+        },
+        {
+          "code": "NCAMC",
+          "name": "Non-Comprehensive AMC",
+          "category": "non_comprehensive",
+          "parts_included": false
+        },
+        {
+          "code": "PMC",
+          "name": "Preventive Maintenance Contract",
+          "category": "preventive",
+          "parts_included": false
+        },
+        {
+          "code": "OCSC",
+          "name": "On-Call Service Contract",
+          "category": "on_call",
+          "parts_included": false
+        }
+      ],
+      "service_types": [
+        {
+          "code": "PM",
+          "name": "Preventive maintenance",
+          "kind": "preventive"
+        },
+        {
+          "code": "BD",
+          "name": "Breakdown repair",
+          "kind": "breakdown"
+        },
+        {
+          "code": "INST",
+          "name": "Installation",
+          "kind": "installation"
+        },
+        {
+          "code": "INSP",
+          "name": "Inspection",
+          "kind": "inspection"
+        }
+      ],
+      "checklists": [],
+      "sort_order": 12
+    },
+    {
+      "code": "printing",
+      "name": "Printing machinery",
+      "description": "Starter configuration for printing machinery businesses.",
+      "equipment_categories": [
+        "Offset press",
+        "Digital press"
+      ],
+      "custom_fields": {},
+      "amc_types": [
+        {
+          "code": "CAMC",
+          "name": "Comprehensive AMC",
+          "category": "comprehensive",
+          "parts_included": true
+        },
+        {
+          "code": "NCAMC",
+          "name": "Non-Comprehensive AMC",
+          "category": "non_comprehensive",
+          "parts_included": false
+        },
+        {
+          "code": "PMC",
+          "name": "Preventive Maintenance Contract",
+          "category": "preventive",
+          "parts_included": false
+        },
+        {
+          "code": "OCSC",
+          "name": "On-Call Service Contract",
+          "category": "on_call",
+          "parts_included": false
+        }
+      ],
+      "service_types": [
+        {
+          "code": "PM",
+          "name": "Preventive maintenance",
+          "kind": "preventive"
+        },
+        {
+          "code": "BD",
+          "name": "Breakdown repair",
+          "kind": "breakdown"
+        },
+        {
+          "code": "INST",
+          "name": "Installation",
+          "kind": "installation"
+        },
+        {
+          "code": "INSP",
+          "name": "Inspection",
+          "kind": "inspection"
+        }
+      ],
+      "checklists": [],
+      "sort_order": 13
+    },
+    {
+      "code": "kitchen",
+      "name": "Commercial kitchen equipment",
+      "description": "Starter configuration for commercial kitchen equipment businesses.",
+      "equipment_categories": [
+        "Refrigeration",
+        "Cooking range",
+        "Dishwasher"
+      ],
+      "custom_fields": {},
+      "amc_types": [
+        {
+          "code": "CAMC",
+          "name": "Comprehensive AMC",
+          "category": "comprehensive",
+          "parts_included": true
+        },
+        {
+          "code": "NCAMC",
+          "name": "Non-Comprehensive AMC",
+          "category": "non_comprehensive",
+          "parts_included": false
+        },
+        {
+          "code": "PMC",
+          "name": "Preventive Maintenance Contract",
+          "category": "preventive",
+          "parts_included": false
+        },
+        {
+          "code": "OCSC",
+          "name": "On-Call Service Contract",
+          "category": "on_call",
+          "parts_included": false
+        }
+      ],
+      "service_types": [
+        {
+          "code": "PM",
+          "name": "Preventive maintenance",
+          "kind": "preventive"
+        },
+        {
+          "code": "BD",
+          "name": "Breakdown repair",
+          "kind": "breakdown"
+        },
+        {
+          "code": "INST",
+          "name": "Installation",
+          "kind": "installation"
+        },
+        {
+          "code": "INSP",
+          "name": "Inspection",
+          "kind": "inspection"
+        }
+      ],
+      "checklists": [],
+      "sort_order": 14
+    },
+    {
+      "code": "electronics",
+      "name": "Electronic equipment",
+      "description": "Starter configuration for electronic equipment businesses.",
+      "equipment_categories": [
+        "Electronic device"
+      ],
+      "custom_fields": {},
+      "amc_types": [
+        {
+          "code": "CAMC",
+          "name": "Comprehensive AMC",
+          "category": "comprehensive",
+          "parts_included": true
+        },
+        {
+          "code": "NCAMC",
+          "name": "Non-Comprehensive AMC",
+          "category": "non_comprehensive",
+          "parts_included": false
+        },
+        {
+          "code": "PMC",
+          "name": "Preventive Maintenance Contract",
+          "category": "preventive",
+          "parts_included": false
+        },
+        {
+          "code": "OCSC",
+          "name": "On-Call Service Contract",
+          "category": "on_call",
+          "parts_included": false
+        }
+      ],
+      "service_types": [
+        {
+          "code": "PM",
+          "name": "Preventive maintenance",
+          "kind": "preventive"
+        },
+        {
+          "code": "BD",
+          "name": "Breakdown repair",
+          "kind": "breakdown"
+        },
+        {
+          "code": "INST",
+          "name": "Installation",
+          "kind": "installation"
+        },
+        {
+          "code": "INSP",
+          "name": "Inspection",
+          "kind": "inspection"
+        }
+      ],
+      "checklists": [],
+      "sort_order": 15
+    },
+    {
+      "code": "other",
+      "name": "Other equipment & services",
+      "description": "Starter configuration for other equipment & services businesses.",
+      "equipment_categories": [
+        "General equipment"
+      ],
+      "custom_fields": {},
+      "amc_types": [
+        {
+          "code": "CAMC",
+          "name": "Comprehensive AMC",
+          "category": "comprehensive",
+          "parts_included": true
+        },
+        {
+          "code": "NCAMC",
+          "name": "Non-Comprehensive AMC",
+          "category": "non_comprehensive",
+          "parts_included": false
+        },
+        {
+          "code": "PMC",
+          "name": "Preventive Maintenance Contract",
+          "category": "preventive",
+          "parts_included": false
+        },
+        {
+          "code": "OCSC",
+          "name": "On-Call Service Contract",
+          "category": "on_call",
+          "parts_included": false
+        }
+      ],
+      "service_types": [
+        {
+          "code": "PM",
+          "name": "Preventive maintenance",
+          "kind": "preventive"
+        },
+        {
+          "code": "BD",
+          "name": "Breakdown repair",
+          "kind": "breakdown"
+        },
+        {
+          "code": "INST",
+          "name": "Installation",
+          "kind": "installation"
+        },
+        {
+          "code": "INSP",
+          "name": "Inspection",
+          "kind": "inspection"
+        }
+      ],
+      "checklists": [],
+      "sort_order": 16
+    }
+  ],
+  "notification_templates": [
+    {
+      "event_key": "employee.created",
+      "channel": "email",
+      "name": "Employee Created",
+      "subject": "Welcome to {{company_name}} on Apollo AMC",
+      "body": "Hello {{name}}, an account has been created for you. Sign in at {{login_url}}.",
+      "variables": [
+        "company_name",
+        "login_url",
+        "name"
+      ]
+    },
+    {
+      "event_key": "amc.created",
+      "channel": "email",
+      "name": "Amc Created",
+      "subject": "AMC {{contract_no}} created",
+      "body": "AMC {{contract_no}} for {{customer_name}} is valid from {{start_date}} to {{end_date}}.",
+      "variables": [
+        "contract_no",
+        "customer_name",
+        "end_date",
+        "start_date"
+      ]
+    },
+    {
+      "event_key": "service.upcoming",
+      "channel": "email",
+      "name": "Service Upcoming",
+      "subject": "Upcoming maintenance visit on {{scheduled_date}}",
+      "body": "Dear {{customer_name}}, a preventive maintenance visit is scheduled on {{scheduled_date}}.",
+      "variables": [
+        "customer_name",
+        "scheduled_date"
+      ]
+    },
+    {
+      "event_key": "service.overdue",
+      "channel": "email",
+      "name": "Service Overdue",
+      "subject": "Overdue service visit {{visit_no}}",
+      "body": "Visit {{visit_no}} for {{customer_name}} scheduled on {{scheduled_date}} is overdue.",
+      "variables": [
+        "customer_name",
+        "scheduled_date",
+        "visit_no"
+      ]
+    },
+    {
+      "event_key": "technician.assigned",
+      "channel": "email",
+      "name": "Technician Assigned",
+      "subject": "New job assigned: {{job_no}}",
+      "body": "You have been assigned {{job_no}} at {{location}} on {{scheduled_date}}.",
+      "variables": [
+        "job_no",
+        "location",
+        "scheduled_date"
+      ]
+    },
+    {
+      "event_key": "complaint.created",
+      "channel": "email",
+      "name": "Complaint Created",
+      "subject": "Complaint {{complaint_no}} registered",
+      "body": "Dear {{customer_name}}, your complaint {{complaint_no}} has been registered.",
+      "variables": [
+        "complaint_no",
+        "customer_name"
+      ]
+    },
+    {
+      "event_key": "complaint.escalated",
+      "channel": "email",
+      "name": "Complaint Escalated",
+      "subject": "Complaint {{complaint_no}} escalated",
+      "body": "Complaint {{complaint_no}} ({{priority}}) has not been resolved within the expected time.",
+      "variables": [
+        "complaint_no",
+        "priority"
+      ]
+    },
+    {
+      "event_key": "service.completed",
+      "channel": "email",
+      "name": "Service Completed",
+      "subject": "Service completed – report {{report_no}}",
+      "body": "Dear {{customer_name}}, the service is complete. Report: {{report_url}}",
+      "variables": [
+        "customer_name",
+        "report_no",
+        "report_url"
+      ]
+    },
+    {
+      "event_key": "amc.expiring",
+      "channel": "email",
+      "name": "Amc Expiring",
+      "subject": "Your AMC {{contract_no}} expires on {{end_date}}",
+      "body": "Dear {{customer_name}}, your AMC {{contract_no}} expires on {{end_date}}. Contact us to renew.",
+      "variables": [
+        "contract_no",
+        "customer_name",
+        "end_date"
+      ]
+    },
+    {
+      "event_key": "amc.expired",
+      "channel": "email",
+      "name": "Amc Expired",
+      "subject": "Your AMC {{contract_no}} has expired",
+      "body": "Dear {{customer_name}}, AMC {{contract_no}} expired on {{end_date}}.",
+      "variables": [
+        "contract_no",
+        "customer_name",
+        "end_date"
+      ]
+    },
+    {
+      "event_key": "warranty.expiring",
+      "channel": "email",
+      "name": "Warranty Expiring",
+      "subject": "Warranty expiring for {{equipment_name}}",
+      "body": "The warranty for {{equipment_name}} ({{serial_no}}) expires on {{expiry_date}}.",
+      "variables": [
+        "equipment_name",
+        "expiry_date",
+        "serial_no"
+      ]
+    },
+    {
+      "event_key": "renewal.followup_due",
+      "channel": "email",
+      "name": "Renewal Followup Due",
+      "subject": "Renewal follow-up due: {{customer_name}}",
+      "body": "Follow up with {{customer_name}} about AMC {{contract_no}} (expires {{end_date}}).",
+      "variables": [
+        "contract_no",
+        "customer_name",
+        "end_date"
+      ]
+    },
+    {
+      "event_key": "quotation.sent",
+      "channel": "email",
+      "name": "Quotation Sent",
+      "subject": "Quotation {{quotation_no}} from {{company_name}}",
+      "body": "Dear {{customer_name}}, please review quotation {{quotation_no}}: {{quotation_url}}",
+      "variables": [
+        "company_name",
+        "customer_name",
+        "quotation_no",
+        "quotation_url"
+      ]
+    },
+    {
+      "event_key": "payment.reminder",
+      "channel": "email",
+      "name": "Payment Reminder",
+      "subject": "Payment reminder – {{amount}} due",
+      "body": "Dear {{customer_name}}, {{amount}} is outstanding against {{reference}}.",
+      "variables": [
+        "amount",
+        "customer_name",
+        "reference"
+      ]
+    },
+    {
+      "event_key": "saas.subscription_expiring",
+      "channel": "email",
+      "name": "Saas Subscription Expiring",
+      "subject": "Your Apollo AMC subscription expires in {{days}} day(s)",
+      "body": "Hello {{name}}, renew {{plan_name}} before {{paid_through}} to avoid interruption: {{renew_url}}",
+      "variables": [
+        "days",
+        "name",
+        "paid_through",
+        "plan_name",
+        "renew_url"
+      ]
+    },
+    {
+      "event_key": "saas.payment_success",
+      "channel": "email",
+      "name": "Saas Payment Success",
+      "subject": "Payment received – thank you",
+      "body": "We received {{amount}} for {{plan_name}}. Invoice {{invoice_no}} is attached.",
+      "variables": [
+        "amount",
+        "invoice_no",
+        "plan_name"
+      ]
+    },
+    {
+      "event_key": "saas.payment_failed",
+      "channel": "email",
+      "name": "Saas Payment Failed",
+      "subject": "Payment failed for your Apollo AMC subscription",
+      "body": "We could not process {{amount}} for {{plan_name}}. Renew now: {{renew_url}}",
+      "variables": [
+        "amount",
+        "plan_name",
+        "renew_url"
+      ]
+    }
+  ]
+}

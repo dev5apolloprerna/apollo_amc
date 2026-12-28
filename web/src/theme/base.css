@@ -1,0 +1,6 @@
+/* Page-wide defaults (HTML elements). Colours come from tokens.css. */
+@layer base {
+  html { font-feature-settings: 'cv11', 'ss01'; }
+  body { @apply bg-background font-sans text-ink antialiased; }
+  :focus-visible { outline: 2px solid rgb(var(--secondary)); outline-offset: 2px; }
+}

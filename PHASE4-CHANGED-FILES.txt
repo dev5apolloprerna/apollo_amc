@@ -1,0 +1,60 @@
+APOLLO AMC - PHASE 4 UPDATE (only new and changed files)
+Copy the AMC folder from this zip onto C:\wamp64\www and choose 'Replace the files in the destination'.
+
+NEW FILES (34):
+  app/Console/Commands/VisitSweep.php
+  app/Http/Controllers/Api/V1/Company/ChecklistController.php
+  app/Http/Controllers/Api/V1/Company/ComplaintController.php
+  app/Http/Controllers/Api/V1/Company/OperationsController.php
+  app/Http/Controllers/Api/V1/Company/ServiceReportController.php
+  app/Http/Controllers/Api/V1/Company/ServiceVisitController.php
+  app/Http/Controllers/Api/V1/PublicSite/PublicEquipmentController.php
+  app/Services/Service/ChecklistService.php
+  app/Services/Service/ComplaintService.php
+  app/Services/Service/ServiceReportService.php
+  app/Services/Service/VisitService.php
+  app/Services/Service/WorkScope.php
+  resources/views/pdf/service-report.blade.php
+  tests/Feature/Service/FieldServiceTest.php
+  web/src/components/data/AuthImage.tsx
+  web/src/components/service/ContractVisits.tsx
+  web/src/components/service/SignaturePad.tsx
+  web/src/components/service/SlaBadge.tsx
+  web/src/components/service/TechnicianSelect.tsx
+  web/src/components/service/VisitActionModals.tsx
+  web/src/hooks/useBlobUrl.ts
+  web/src/pages/complaints/ComplaintDetailPage.tsx
+  web/src/pages/complaints/ComplaintFormPage.tsx
+  web/src/pages/complaints/ComplaintsPage.tsx
+  web/src/pages/dashboard/OperationsPanel.tsx
+  web/src/pages/public/QrEquipmentPage.tsx
+  web/src/pages/reports/ServiceReportDetailPage.tsx
+  web/src/pages/reports/ServiceReportsPage.tsx
+  web/src/pages/settings/ChecklistsPage.tsx
+  web/src/pages/technician/JobPage.tsx
+  web/src/pages/visits/VisitDetailPage.tsx
+  web/src/pages/visits/VisitsPage.tsx
+  web/src/types/service.ts
+  web/src/utils/image.ts
+
+CHANGED FILES (20):
+  README-FIRST.txt
+  app/Models/AmcContract.php
+  app/Models/ChecklistTemplate.php
+  app/Models/Complaint.php
+  app/Models/EquipmentCategory.php
+  app/Models/ServiceSchedule.php
+  app/Models/ServiceVisit.php
+  app/Providers/AppServiceProvider.php
+  app/Services/Amc/AmcContractService.php
+  docs/PROJECT_STATUS.md
+  docs/api/04-api-inventory.md
+  routes/api.php
+  routes/console.php
+  web/src/App.tsx
+  web/src/components/data/StatusBadge.tsx
+  web/src/layouts/CompanyShell.tsx
+  web/src/pages/amc/AmcContractDetailPage.tsx
+  web/src/pages/dashboard/DashboardPage.tsx
+  web/src/pages/equipment/EquipmentDetailPage.tsx
+  web/src/pages/technician/TechnicianDashboardPage.tsx

@@ -1,0 +1,42 @@
+Phase 7 - Flutter mobile app: files added or changed
+Copy the AMC folder onto C:\wamp64\www and choose Replace.
+
+ADDED:
+  app/Http/Controllers/Api/V1/Company/DeviceController.php
+  app/Services/Notifications/PushService.php
+  docs/integrations/mobile-app.md
+  mobile/README.md
+  mobile/analysis_options.yaml
+  mobile/android/app/src/main/AndroidManifest.xml
+  mobile/lib/core/api.dart
+  mobile/lib/core/format.dart
+  mobile/lib/core/outbox.dart
+  mobile/lib/core/session.dart
+  mobile/lib/main.dart
+  mobile/lib/screens/complaint_screen.dart
+  mobile/lib/screens/complaints_screen.dart
+  mobile/lib/screens/home_shell.dart
+  mobile/lib/screens/job_screen.dart
+  mobile/lib/screens/login_screen.dart
+  mobile/lib/screens/new_complaint_screen.dart
+  mobile/lib/screens/notifications_screen.dart
+  mobile/lib/screens/overview_screen.dart
+  mobile/lib/screens/profile_screen.dart
+  mobile/lib/screens/report_screen.dart
+  mobile/lib/screens/visits_screen.dart
+  mobile/lib/ui/theme.dart
+  mobile/lib/ui/widgets.dart
+  mobile/pubspec.yaml
+  mobile/test/widget_test.dart
+  tests/Feature/Mobile/MobileApiTest.php
+
+CHANGED:
+  .env.example
+  .env.production.example
+  .env.staging.example
+  app/Services/Notifications/NotificationService.php
+  config/apollo.php
+  docs/PROJECT_STATUS.md
+  docs/api/04-api-inventory.md
+  docs/security/security-review.md
+  routes/api.php

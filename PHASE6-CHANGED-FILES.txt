@@ -1,0 +1,50 @@
+APOLLO AMC - PHASE 6 UPDATE (only new and changed files)
+Copy the AMC folder from this zip onto C:\wamp64\www and choose 'Replace the files in the destination'.
+
+NEW FILES (22):
+  app/Console/Commands/ApolloBackup.php
+  app/Http/Controllers/Api/V1/Admin/BackupController.php
+  app/Http/Controllers/Api/V1/Company/ActivityLogController.php
+  app/Http/Controllers/Api/V1/Company/WhatsAppController.php
+  app/Http/Controllers/Api/V1/Webhooks/WhatsAppWebhookController.php
+  app/Services/Notifications/WhatsAppService.php
+  app/Services/Ops/BackupService.php
+  deploy/README.md
+  deploy/backup-offsite.sh
+  deploy/crontab.txt
+  deploy/deploy.sh
+  deploy/nginx/api.conf
+  deploy/nginx/web.conf
+  deploy/supervisor/apollo-worker.conf
+  docs/deployment/backup-restore.md
+  docs/deployment/go-live-checklist.md
+  docs/integrations/whatsapp-setup.md
+  docs/security/security-review.md
+  tests/Feature/Ops/OpsTest.php
+  web/src/pages/admin/AdminBackupsPage.tsx
+  web/src/pages/settings/ActivityLogPage.tsx
+  web/src/pages/settings/WhatsAppSettingsPage.tsx
+
+CHANGED FILES (22):
+  .env.example
+  .env.production.example
+  .env.staging.example
+  README-FIRST.txt
+  app/Console/Commands/ApolloDoctor.php
+  app/Console/Commands/RunNotifications.php
+  app/Http/Controllers/Api/V1/Company/ComplaintController.php
+  app/Http/Middleware/SecurityHeaders.php
+  app/Providers/AppServiceProvider.php
+  app/Services/Billing/SubscriptionService.php
+  app/Services/Notifications/NotificationService.php
+  app/Services/Service/VisitService.php
+  app/Support/Setup/HealthChecks.php
+  config/apollo.php
+  docs/PROJECT_STATUS.md
+  docs/api/04-api-inventory.md
+  docs/deployment/deployment.md
+  routes/api.php
+  routes/console.php
+  web/src/App.tsx
+  web/src/layouts/AdminShell.tsx
+  web/src/layouts/CompanyShell.tsx

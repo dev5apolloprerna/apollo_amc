@@ -1,0 +1,21 @@
+/// <reference types="vitest" />
+import { defineConfig, loadEnv } from 'vite';
+import react from '@vitejs/plugin-react';
+import path from 'node:path';
+
+export default defineConfig(({ mode }) => {
+  const env = loadEnv(mode, process.cwd(), '');
+  return {
+    plugins: [react()],
+    resolve: { alias: { '@': path.resolve(__dirname, 'src') } },
+    server: {
+      port: 5173,
+      // Listen on the local network too, so a phone on the same Wi-Fi can open the technician app.
+      host: true,
+      // Same-origin in development so auth cookies + CSRF cookie just work.
+      proxy: { '/api': { target: env.VITE_DEV_API_PROXY || 'http://127.0.0.1:8000', changeOrigin: true } },
+    },
+    build: { sourcemap: mode !== 'production', chunkSizeWarningLimit: 900 },
+    test: { environment: 'jsdom', globals: true, setupFiles: ['./src/test-setup.ts'] },
+  };
+});
